@@ -11,9 +11,9 @@ Corporación Favorita (a major grocery retailer in Ecuador) faces stockouts on h
 * **Visualization:** `matplotlib`, `seaborn`
 
 ## Project Structure
-* `01_load_to_db.py` — Chunked ingestion of Kaggle CSVs into an indexed SQLite database.
-* `02_sql_analysis.sql` — Business queries analyzing top product families, store performance, payday spikes, and promo lift.
-* `03_eda_and_viz.py` — Data cleaning (linear interpolation for missing oil prices), seasonality analysis, time-series decomposition, and 7-day moving average baseline forecast.
+* `load.py` — Chunked ingestion of Kaggle CSVs into an indexed SQLite database.
+* `sql_analysis.sql` — Business queries analyzing top product families, store performance, payday spikes, and promo lift.
+* `eda.py` — Data cleaning (linear interpolation for missing oil prices), seasonality analysis, time-series decomposition, and 7-day moving average baseline forecast.
 * `outputs/` — Generated visualizations.
 
 ## Key Insights
