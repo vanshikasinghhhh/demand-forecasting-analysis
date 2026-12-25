@@ -23,7 +23,6 @@ Corporación Favorita (a major grocery retailer in Ecuador) faces stockouts on h
 
 ## Visual Highlights
 ![Overall Sales Trend](outputs/01_overall_sales_trend.png)
-![Seasonality Patterns](outputs/02_seasonality_patterns.png)
 
 **Summary**
 In high-volume grocery retail, inaccurate demand planning creates a costly imbalance: stockouts lead to lost revenue and dissatisfied customers, while overstocking drives operational waste and spoilage—especially for perishable goods. To solve this business problem, I built an end-to-end Demand Forecasting Analysis using the Kaggle Corporación Favorita Store Sales dataset, analyzing over 3 million historical records across 54 stores, 33 product families, holiday calendars, promotions, and macroeconomic oil prices.
