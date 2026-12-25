@@ -25,12 +25,6 @@ Corporación Favorita (a major grocery retailer in Ecuador) faces stockouts on h
 ![Overall Sales Trend](outputs/01_overall_sales_trend.png)
 ![Seasonality Patterns](outputs/02_seasonality_patterns.png)
 
-## How to Run Locally
-1. Clone this repository.
-2. Download the dataset from [Kaggle Store Sales Competition](https://www.kaggle.com/competitions/store-sales-time-series-forecasting/data) and place the CSVs inside a `data/` folder.
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
 **Summary**
 In high-volume grocery retail, inaccurate demand planning creates a costly imbalance: stockouts lead to lost revenue and dissatisfied customers, while overstocking drives operational waste and spoilage—especially for perishable goods. To solve this business problem, I built an end-to-end Demand Forecasting Analysis using the Kaggle Corporación Favorita Store Sales dataset, analyzing over 3 million historical records across 54 stores, 33 product families, holiday calendars, promotions, and macroeconomic oil prices.
 To efficiently store and query the relational data in VS Code, I engineered a local SQLite database using chunked Python ingestion and indexing for fast query performance. Using SQL, I executed multi-table joins, aggregations, and analytical views to identify top revenue-generating product categories, compare regional store performance, measure promotional lift, and quantify demand surges during Ecuador’s bi-monthly paydays (the 15th and end of the month).
